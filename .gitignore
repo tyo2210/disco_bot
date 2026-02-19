@@ -50,3 +50,4 @@ Thumbs.db
 # Optional: local config files
 config.json
 config.local.json
+*.pub
